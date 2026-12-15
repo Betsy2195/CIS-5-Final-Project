@@ -53,34 +53,110 @@ In Visual Studio on Windows, open the `.cpp` file and use **Local Windows Debugg
 
 In this README, add a short explanation written in your own words. State what your program does, which course topics it uses, and paste a sample run from a session you actually completed.
 
-The sample session below is only an illustration of format. Your program will differ.
+Sample Run:
 
 ```
-Name: Ada Lee
-Score: 91.5
-Name: Ben
-Score: 78
-Name: Cy
-Score: 64.25
+CIS 5 Final Project
 
-Name      Score
-Ada Lee    91.5
-Ben        78.0
-Cy         64.2
-Wrote report.txt
+Name: Betsy
+Hello, Betsy! Welcome to the Twisted Wonderland Quiz.
+
+Question: Who is the alchemy teacher?
+Points: 5
+Your answer: Crewel
+Correct!
+
+Question: Which dorm dressed as pirates for the Halloween event?
+Points: 5
+Your answer: Savanaclaw
+Correct!
+
+Question: Is Crowley useful?
+Points: 20
+Your answer: No
+Correct!
+
+Question: Who is Ignyhide's housewarden?
+Points: 5
+Your answer: Idia
+Correct!
+
+Question: How many students overblot by the end of book 7?
+Points: 5
+Your answer: 7
+Correct!
+
+Question: What is included in both the leech twin's favorite foods?
+Points: 15
+Your answer: Octopus
+Correct!
+
+Question: What is the name of the Yuu in 'Book of Heartslabyul'?
+Points: 15
+Your answer: Yuuken
+Correct!
+
+Question: Which character is obsessed with people brushing their teeth correctly?
+Points: 15
+Your answer: Trey
+Correct!
+
+Question: Which of the leech twins messes with Riddle?
+Points: 5
+Your answer: Floyd
+Correct!
+
+Question: Which character is inspired by the Cheshire cat?
+Points: 5
+Your answer: Chenya
+Correct!
+
+Question: Which student has been held back a year?
+Points: 10
+Your answer: Leona
+Correct!
+
+Question: Who is Neige's secret fan?
+Points: 10
+Your answer: Rook
+Correct!
+
+Question: Which character absolutely hates bugs?
+Points: 10
+Your answer: Jamil
+Correct!
+
+Question: Which NRC dorm is based on the movie 'Sleeping Beauty'?
+Points: 5
+Your answer: Diasomnia
+Correct!
+
+Question: Who is the oldest character in Diasomnia
+Points: 10
+Your answer: ?
+Wrong.
+
+Your score is 130 out of 140.
+
+     Question: Who is the oldest character in Diasomnia
+       Answer: Lilia
 ```
 
-Example write-up:
+Write-up:
 
 ```
-This program reads three names and scores, prints a table that lines up, and writes the same table to a file. setw and left/right set the columns. A struct holds each row. A pointer is used to update a count. I used getline so a name can have a space.
+This program is a 15 question quiz. It first asks the user's name and then, after greeting them, it asks them the first question.
+All the questions are put into an array, loops are used to ask all the questions, and if/else statements keep track of if the user
+got the answer right or wrong. Functions are used for the greeting, to randomize, and to ask the questions. Struct is defined in
+Question, showing the prompt, answer, and points. I used a pointer in randomizeQuestions and a reference in the ask function.
+When showing the questions and answers the user got wrong, it is formatted using setw to make them more visible.
 ```
 
 ## Demo Video
 
 Record a short video in which you show your editor or Codespaces, scroll through your source code, and run the program. Host the video on Google Drive or YouTube, and set the sharing permissions so that the instructor can view it. Paste the link in the space below.
 
-**Demo video link:** _add your link here_
+**Demo video link:** https://drive.google.com/file/d/1OVOabl-qegSPMrgkb2FxaPx_YVFrJFLI/view?usp=sharing 
 
 ## Submission
 
